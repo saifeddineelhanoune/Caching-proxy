@@ -158,6 +158,7 @@ func (p *CachingProxy) ClearCache() {
 	log.Printf("Cache cleared. Total entries: %d", p.cache.Size())
 }
 
+
 func (p *CachingProxy) CacheStats() int {
 	return p.cache.Size()
 }
